@@ -1,0 +1,109 @@
+@import url("https://fonts.googleapis.com/css?family=Poppins:400,500,600,700,800,900");
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  height: 100vh;
+  width: 100vw;
+  background-color: #ffebcd;
+  overflow-x: hidden;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin-top: 8px;
+  margin-bottom: 15px;
+}
+
+.box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: 100%;
+  max-width: 360px;
+  border-radius: 25px;
+  background-color: rgba(0, 0, 0, 0.1);
+  border: 10px solid rgba(0, 0, 0, 0.05);
+}
+
+h4 {
+  font-weight: 900;
+  font-size: 1.5em;
+  margin-top: 20px;
+}
+
+.sub {
+  font-weight: 600;
+  margin: 5px 0;
+}
+
+.box-1 {
+  display: flex;
+  flex-direction: column;
+  margin: 20px;
+  align-items: baseline;
+}
+
+.box-2 {
+  outline: none;
+  padding: 12px 12px;
+  border-radius: 4px;
+  width: 250px;
+  font-size: 15px;
+  border: none;
+}
+
+.btn {
+  background-color: rgba(0, 0, 0, 0.05);
+  margin: 20px 0px;
+  padding: 15px;
+  width: 270px;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn:hover {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+#caution {
+  display: none;
+  text-align: center;
+  color: black;
+}
+
+#caution p {
+  padding: 10px 35px;
+  font-size: 18px;
+}
+
+.valid {
+  color: green;
+}
+
+.valid:before {
+  content: "✔";
+  margin-right: 10px;
+}
+
+.invalid {
+  color: red;
+}
+
+.invalid:before {
+  content: "✖";
+  margin-right: 10px;
+}
