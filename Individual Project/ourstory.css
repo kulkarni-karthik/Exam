@@ -1,0 +1,305 @@
+@import url("https://fonts.googleapis.com/css?family=Poppins:400,500,600,700,800,900");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f5f5f5;
+}
+
+.wrapper {
+  display: flex;
+}
+
+.sidebar {
+  background: #fff;
+  padding: 30px;
+  height: 100vh;
+  position: fixed;
+}
+
+.logo img {
+  cursor: pointer;
+  height: 132px;
+  width: 200px;
+  margin-bottom: 30px;
+  margin-top: -20px;
+}
+
+.nav {
+  list-style: none;
+}
+
+.nav li {
+  padding: 5px 0px;
+  font-family: "Poppins";
+}
+
+.nav li a {
+  color: #464545;
+  cursor: pointer;
+  text-decoration: none;
+  font-size: 12.3px;
+  letter-spacing: 1px;
+}
+
+.nav li a:active{
+    color: #00a8cc;
+}
+
+.nav li a:hover {
+  color: #00a8cc;
+  transition: 0.2s ease;
+}
+
+.social {
+  margin-top: 60px;
+  display: flex;
+  gap: 22px;
+  cursor: pointer;
+}
+
+.icon i {
+  font-size: 21px;
+  color: #000;
+}
+
+.icon i:active{
+    color: #000;
+}
+
+.icon i:hover {
+  color: #00a8cc;
+  transition: 0.3s ease;
+}
+
+.menu-title {
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+  background: #fff;
+  color: #464545;
+  text-decoration: none;
+  font-size: 12.3px;
+  letter-spacing: 1px;
+}
+
+.submenu {
+  list-style: none;
+  padding: 0px;
+  display: none;
+}
+
+.submenu li a{
+  color: #9c9b9b;
+  cursor: pointer;
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+
+/* Grid */
+
+.content {
+  margin-left: 240px;
+  width: calc(100% - 240px);
+  background-color: #fff;
+  padding: 0px 50px;
+  vertical-align: baseline;
+}
+
+
+.name h1{
+    font-family: 'Raleway', sans-serif;
+    font-size: 47px;
+    font-weight: 300;
+    text-align: center;
+    margin-top: 80px;
+    margin-bottom: 100px;
+    letter-spacing: 1px;
+    color: #494949;
+}
+
+.name p{
+    font-family: 'Raleway' , sans-serif;
+    font-size: 25px;
+    font-weight: 100;
+    text-align: center;
+    margin-top: -70px;
+    margin-bottom: 100px;
+    letter-spacing: 1px;
+    color: #777B80;
+}
+
+.grid{
+    display: grid;
+    grid-template-columns: repeat(2, 2fr);
+    gap: 100px 30px;
+}
+
+.text{
+    text-align: center;
+    margin-top: 60px;
+}
+
+.grid .left {
+  opacity: 0;
+  transform: translateX(-80px); 
+  animation: slideX 1s ease forwards;
+  animation-delay: 0.6s; 
+}
+
+@keyframes slideX {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.grid .right {
+  opacity: 0;
+  transform: translateX(80px); 
+  animation: slideX 1s ease forwards;
+  animation-delay: 0.6s;
+}
+
+@keyframes slideX {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+
+.text h2{
+    font-family: 'Raleway' , sans-serif;
+    font-size: 20px;
+    color: #2c2b2b;
+    font-weight: 100;
+    margin-bottom: 20px;
+}
+
+.text p{
+    font-family: "Raleway" sans-serif;
+    color: #777B80;
+    line-height: 25px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.btn{
+    padding: 8px 15px;
+    font-family: "Poppins";
+    background-color: #037b96;
+    text-decoration: none;
+    font-size: 13px;
+    color: #fff;
+    letter-spacing: 0.7px;
+}
+
+.btn:hover{
+    background-color: #00a8cc;
+    transition: 0.3s ease;
+}
+
+/* Footer */
+
+.hero1 {
+  background: #181818;
+  color: #fff;
+  margin-top: 170px;
+  min-height: 270px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-family: "Poppins";
+  width: 105%;
+  padding: 0;
+}
+
+.hero1 img{
+    margin-bottom: 30px;
+}
+
+.hero1 p{
+  font-family: Raleway, sans-serif;
+  font-size: 12px;
+  margin-top: 20px;
+  letter-spacing: 0.7px;
+  font-weight: 100;
+}
+
+.hero1 p a{
+    text-decoration: none;
+    color: #fff;
+}
+
+.link:hover{
+  color: #037b96;
+}
+
+.demo-count-box{
+  position: fixed;
+  right: 2px;
+  bottom: 160px; 
+  background: #fff;
+  padding: 16px 18px;
+  border-radius: 1px;
+  text-align: center;
+  display: flex;
+
+}
+
+.demo-count-box h3{
+  margin: 0;
+  font-size: 19px;
+  font-weight: 700;
+  color: #000;
+}
+
+.demo-count-box p{
+  margin: 5px 0 0;
+  font-size: 14px;
+  color: #555;
+}
+
+/* BUY NOW button */
+.buy-now-btn{
+  position: fixed;
+  right: 2px;
+  bottom: 95px; 
+  background: #F21E4E;
+  color: #fff;
+  text-decoration: none;
+  padding: 16px 18px;
+  font-weight: 600;
+  font-size: 14px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+  z-index: 999;
+}
+
+.buy-now-btn:hover{
+  background: #ca0734;
+}
+/* BACK TO TOP BUTTON */
+#backToTop{
+  position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: 2px solid #fff;
+    background: transparent;
+    color: #8c8484;
+    font-size: 24px;
+    cursor: pointer;
+    display: none;
+    z-index: 1000;
+}
